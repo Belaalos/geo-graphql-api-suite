@@ -1,6 +1,6 @@
-# GraphQL API Tests
+# Geo GraphQL API Suite
 
-![CI](https://github.com/Belaalos/graphql-api-tests/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/Belaalos/geo-graphql-api-suite/actions/workflows/ci.yml/badge.svg)
 
 pytest tests against the public [Countries GraphQL API](https://github.com/trevorblades/countries): plain queries, variables, nested fields, filters and negative cases.
 
